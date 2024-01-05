@@ -87,4 +87,17 @@ You can modify `Resource`s that implement the `Reflect` trait by their name.
 ```swift
 MyStructResource.number1 = 100
 MyEnumResource = Option2
+MyEnumResource = StructVariant { a: 5.2, b: "Hi!" }
 ```
+
+## Entity Queries and Modification
+
+[*Coming soon...*](https://github.com/doonv/bevy_dev_console/issues/3)
+
+## Loops
+
+[*Coming soon...*](https://github.com/doonv/bevy_dev_console/issues/8)
+
+## The end, for now
+
+`bevy_dev_console` is still in active development, and more features will be added soon.
