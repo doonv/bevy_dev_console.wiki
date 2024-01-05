@@ -65,6 +65,8 @@ Every value can have one of these types:
 - **Reference**: A mutable reference to another value.
 - **Object**: A dynamic object, equivalent to `HashMap<String, Value>` in Rust.
 - **StructObject**: A dynamic object, but with a name. Used for enum assignments.
+- **Tuple**: [*Coming Soon...*](https://github.com/doonv/bevy_dev_console/issues/9)
+- **StructTuple**: [*Coming Soon...*](https://github.com/doonv/bevy_dev_console/issues/9)
 - **Resource**: A reference to a resource that can be modified.
 
 ## Functions
