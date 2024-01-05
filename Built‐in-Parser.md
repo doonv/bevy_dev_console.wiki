@@ -78,7 +78,7 @@ $ print "Hello World!"
 INFO "Hello World!"
 ```
 
-Custom functions can be created and added, see the [`custom_functions.rs` example](https://github.com/doonv/bevy_dev_console/blob/master/examples/custom_functions.rs) for an example.
+Custom functions can be created and added, see the [`custom_functions.rs`](https://github.com/doonv/bevy_dev_console/blob/master/examples/custom_functions.rs) for an example.
 
 ## Resource Modification
 
