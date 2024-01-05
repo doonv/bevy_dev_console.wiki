@@ -57,7 +57,7 @@ $ x
 Every value can have one of these types:
 
 - **None**: The same as `()` in Rust.
-- **Number**: Any type of Rust number, along with these 2 additional types:
+- **Number**: Any type of Rust number (You can specify a type like this: `5usize`, `2.4f32`, `8f64`), along with these 2 additional types:
   - **Integer**: A generic integer of an unknown size that can get downcasted to the appropriate size when used with an integer of a known size.
   - **Float**: A generic float of an unknown size that can get downcasted to the appropriate size when used with an float of a known size.
 - **Boolean**: A value that can either be `true` or `false`.
