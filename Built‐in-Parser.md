@@ -69,7 +69,7 @@ Every value can have one of these types:
 - **StructTuple**: [*Coming Soon...*](https://github.com/doonv/bevy_dev_console/issues/9)
 - **Resource**: A reference to a resource that can be modified.
 
-## Functions
+## Native Functions
 
 You can call functions by the name, followed by space seperated arguments.
 
@@ -78,7 +78,11 @@ $ print "Hello World!"
 INFO "Hello World!"
 ```
 
-Custom functions can be created and added, see the [`custom_functions.rs`](https://github.com/doonv/bevy_dev_console/blob/master/examples/custom_functions.rs) for an example.
+Custom native functions can be created and added, see the [`custom_functions.rs`](https://github.com/doonv/bevy_dev_console/blob/master/examples/custom_functions.rs) for an example.
+
+## Functions/Closures
+
+[*Coming soon...*](https://github.com/doonv/bevy_dev_console/issues/12)
 
 ## Resource Modification
 
