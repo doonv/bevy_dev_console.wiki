@@ -64,9 +64,9 @@ Every value can have one of these types:
 - **String**: An array of characters, the same as the `String` type in Rust.
 - **Reference**: A mutable reference to another value.
 - **Object**: A dynamic object, equivalent to `HashMap<String, Value>` in Rust.
-- **StructObject**: A dynamic object, but with a name. Used for enum assignments.
-- **Tuple**: [*Coming Soon...*](https://github.com/doonv/bevy_dev_console/issues/9)
-- **StructTuple**: [*Coming Soon...*](https://github.com/doonv/bevy_dev_console/issues/9)
+- **StructObject**: A dynamic object, but with a name. Mostly used for enum assignments.
+- **Tuple**: A dynamic tuple.
+- **StructTuple**: A dynamic tuple, but with a name. Mostly used for enum assignments.
 - **Resource**: A reference to a resource that can be modified.
 
 ## Native Functions
@@ -94,6 +94,7 @@ You can modify `Resource`s that implement the `Reflect` trait by their name.
 MyStructResource.number1 = 100
 MyEnumResource = Option2
 MyEnumResource = StructVariant { a: 5.2, b: "Hi!" }
+MyEnumResource = TupleVariant(false)
 ```
 
 ## Entity Queries and Modification
