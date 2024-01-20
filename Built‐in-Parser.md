@@ -35,7 +35,6 @@ ERROR Variable `x` was moved
 For simplicity, references are always mutable, and you can have multiple of them.
 
 You can deference references to modify the value they are references.
-Dereferencing cannot be used in any other context at the moment.
 
 ```swift
 $ x = "Hi"
@@ -46,10 +45,18 @@ $ z = &x
 > "Hi"
 $ *z = "Bye"
 > "Bye"
-$ y
-> "Bye"
 $ x
 > "Bye"
+$ y
+> "Bye"
+```
+
+You can also use dereferencing to clone a variable's value.
+
+```swift
+$ x = "Hmmm"
+$ y = *x
+$ z = x
 ```
 
 ## Types
