@@ -2,7 +2,8 @@ The built-in parser provides a mini-language that can evaluate expressions, call
 
 The built-in parser is enabled by default and can be disabled by disabling the `builtin-parser` feature.
 
-**This guide assumes you already know how Rust works.**
+> [!IMPORTANT]
+> This guide assumes you already have used Rust before and that you know how it works.
 
 ## Basic variable assignments and math
 
